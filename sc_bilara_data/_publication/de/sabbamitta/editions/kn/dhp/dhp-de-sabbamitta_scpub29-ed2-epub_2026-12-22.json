@@ -1,0 +1,47 @@
+{
+  "publication_number": "scpub29",
+  "text_uid": "dhp",
+  "edition_number": "ed2",
+  "publication_isbn": "",
+  "publication_blurb": null,
+  "cip": false,
+  "publication_type": "epub",
+  "page_width": "6in",
+  "page_height": "9in",
+  "cover_bleed": null,
+  "cover_flap_width": null,
+  "cover_theme_color": "orange",
+  "main_toc_depth": "1",
+  "secondary_toc": false,
+  "sources": {
+    "main_text": "translation-de-sabbamitta",
+    "notes": "comment-de-sabbamitta",
+    "reference": "reference",
+    "markup": "html"
+  },
+  "number_of_volumes": 1,
+  "volumes": [
+    {
+      "volume_number": null,
+      "volume_isbn": null,
+      "volume_acronym": "Dhp",
+      "volume_translation_title": null,
+      "volume_root_title": null,
+      "volume_blurb": null,
+      "cover_background_image": null,
+      "cover_image": null,
+      "frontmatter": [
+        "halftitlepage",
+        "imprint",
+        "main-toc"
+      ],
+      "mainmatter": [
+        "dhp"
+      ],
+      "backmatter": [
+        "endnotes",
+        "colophon"
+      ]
+    }
+  ]
+}
