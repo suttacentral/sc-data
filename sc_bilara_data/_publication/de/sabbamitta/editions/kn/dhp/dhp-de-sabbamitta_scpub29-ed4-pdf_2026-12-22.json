@@ -34,7 +34,11 @@
         "titlepage",
         "halftitlepage",
         "imprint",
-        "main-toc"
+        "main-toc",
+        "./matter/foreword.html",
+        "./matter/preface.html",
+        "./matter/introduction.html",
+        "./matter/acknowledgements.html"
       ],
       "mainmatter": [
         "dhp"
